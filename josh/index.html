@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ko" data-color-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>박정수 설비</title>
+  <meta name="description" content="30년 차 배관수리공 박정수의 시공 사례와 집수리 꿀팁 (더미 데이터)">
+  <script>
+    (function () {
+      var mode;
+      try { mode = localStorage.getItem('color-mode'); } catch (e) {}
+      if (!mode) mode = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.dataset.colorMode = mode;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;700&family=Sriracha&family=Noto+Sans+KR:wght@400;500;600;700&family=Jua&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#">
+      <span class="logo-first">박정수</span>
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="14" height="12" viewBox="0 0 14 12" fill="none"><path d="M1.8 4.2c.7 1.2 1.4 2.4 2 3.6.3.5.6 1.6 1 2 .9.8 1.5.5 2-.7.3-.9.4-2 .8-2.9.3-1 1.7.6 2.2.9.5.4 3.8 2.5 3.1.6-.2-.6-.3-1.3-.4-1.9-.1-.6-.4-1.4-.4-2.1 0-.8-.4-1.5-.4-2.3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="logo-last">설비</span>
+    </a>
+
+    <nav class="main-nav" aria-label="주 메뉴">
+      <a href="#">카테고리</a>
+      <a href="#">시공 사례</a>
+      <a href="#">꿀팁</a>
+      <a href="#">소개</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="검색">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn sound-toggle" aria-label="소리 끄기" aria-pressed="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path class="wave" d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path class="wave wave-2" d="M19.07 4.93a10 10 0 0 1 0 14.14"/><line class="mute" x1="23" y1="9" x2="17" y2="15"/><line class="mute" x1="17" y1="9" x2="23" y2="15"/></svg>
+      </button>
+      <button class="icon-btn theme-toggle" aria-label="라이트 모드로 바꾸기">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <mask id="moon-mask"><rect x="0" y="0" width="24" height="24" fill="white"/><circle class="moon-cut" cx="24" cy="4" r="8" fill="black"/></mask>
+          <circle class="sun-core" cx="12" cy="12" r="5" mask="url(#moon-mask)" fill="currentColor" stroke="none"/>
+          <g class="sun-rays"><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></g>
+        </svg>
+      </button>
+      <a class="icon-btn" href="#" aria-label="RSS 피드">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+      </a>
+      <button class="icon-btn menu-btn" aria-label="메뉴 열기">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" aria-label="모바일 메뉴" hidden>
+    <a href="#">카테고리</a><a href="#">시공 사례</a><a href="#">꿀팁</a><a href="#">소개</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="sky" aria-hidden="true">
+    <svg class="rainbow" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid meet">
+      <g fill="none" stroke-linecap="round" stroke-width="10">
+        <path class="arc arc-1" d="M50 360a270 270 0 0 1 540 0"/>
+        <path class="arc arc-2" d="M62 360a258 258 0 0 1 516 0"/>
+        <path class="arc arc-3" d="M74 360a246 246 0 0 1 492 0"/>
+        <path class="arc arc-4" d="M86 360a234 234 0 0 1 468 0"/>
+        <path class="arc arc-5" d="M98 360a222 222 0 0 1 444 0"/>
+        <path class="arc arc-6" d="M110 360a210 210 0 0 1 420 0"/>
+      </g>
+    </svg>
+    <svg class="clouds clouds-back" viewBox="0 0 1440 220" preserveAspectRatio="none"><path d="M0 120c60-50 140-60 200-20 50-60 160-70 220-10 60-40 150-40 200 10 70-60 190-60 250 0 60-50 160-50 220 0 60-40 150-50 210 10 50-30 100-30 140 0V220H0Z"/></svg>
+    <svg class="clouds clouds-front" viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0 140c80-40 160-40 220 0 70-60 180-60 250 0 60-30 140-30 190 10 80-60 200-60 270 0 50-30 130-30 180 10 70-50 170-50 240 0 40-20 70-20 90-10V200H0Z"/></svg>
+
+    <svg class="mascot" viewBox="0 0 220 260" aria-hidden="true">
+      <ellipse class="mascot-shadow" cx="110" cy="248" rx="70" ry="9"/>
+      <g class="mascot-body">
+        <!-- 다리 -->
+        <path d="M58 214c10 18 38 22 52 8 14 14 42 10 52-8l-10-20H68Z" fill="#2c3e8f"/>
+        <rect x="52" y="214" width="40" height="18" rx="9" fill="#1a1d24"/>
+        <rect x="128" y="214" width="40" height="18" rx="9" fill="#1a1d24"/>
+        <!-- 몸통 (멜빵 작업복) -->
+        <path d="M60 150c0-26 22-40 50-40s50 14 50 40v54H60Z" fill="#f5c84b"/>
+        <path d="M72 160h76v52H72Z" fill="#3552b8"/>
+        <path d="M74 112l10 48M146 112l-10 48" stroke="#3552b8" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="84" cy="160" r="4" fill="#ffd968"/><circle cx="136" cy="160" r="4" fill="#ffd968"/>
+        <rect x="98" y="172" width="24" height="16" rx="3" fill="#2a43a0"/>
+        <!-- 팔과 스패너 -->
+        <path d="M62 150c-14 10-20 30-12 44" stroke="#f5c84b" stroke-width="18" stroke-linecap="round" fill="none"/>
+        <g class="mascot-arm">
+          <path d="M158 150c16 4 26 0 34-12" stroke="#f5c84b" stroke-width="18" stroke-linecap="round" fill="none"/>
+          <circle cx="194" cy="136" r="10" fill="#f1c6a0"/>
+          <g transform="rotate(-35 196 120)">
+            <rect x="191" y="84" width="10" height="44" rx="4" fill="#aab4c3"/>
+            <path d="M184 72a14 14 0 1 0 24 0l-6 8h-12Z" fill="#c5cdd8"/>
+          </g>
+        </g>
+        <!-- 머리 -->
+        <circle cx="110" cy="76" r="40" fill="#f1c6a0"/>
+        <path d="M70 70c0-28 18-44 40-44s40 16 40 44Z" fill="#d6413b"/>
+        <path d="M64 72h70c10 0 18 2 22 6H64Z" fill="#b8322d"/>
+        <rect x="100" y="38" width="20" height="16" rx="4" fill="#fff" opacity=".9"/>
+        <text x="110" y="51" font-size="12" text-anchor="middle" font-family="Jua, sans-serif" fill="#b8322d">P</text>
+        <!-- 얼굴 -->
+        <circle cx="96" cy="86" r="4.5" fill="#1a1d24"/><circle cx="124" cy="86" r="4.5" fill="#1a1d24"/>
+        <path d="M92 100c6-4 12-4 18 0 6-4 12-4 18 0-4 6-12 8-18 4-6 4-14 2-18-4Z" fill="#6b4b3a"/>
+        <circle cx="86" cy="98" r="5" fill="#f19c8a" opacity=".6"/><circle cx="134" cy="98" r="5" fill="#f19c8a" opacity=".6"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="layout">
+    <div class="col-main">
+    <div class="hero-main">
+      <h1 class="bubble-title" aria-label="뚝딱!">
+        <span data-text="뚝딱!">뚝딱!</span>
+        <small class="bubble-sub">30년 차 배관수리공의 현장 노트</small>
+      </h1>
+
+      <div class="intro-card">
+        <p>🔧 <strong>안녕하세요, 박정수입니다.</strong> 서울 마포에서 30년째 물길을 고치고 있어요. 누수 탐지, 급수·난방 배관 교체, <a href="#">보일러 시공</a>까지 직접 합니다.</p>
+        <p>지금까지 약 <strong>4,800곳</strong>의 집과 가게를 다녀왔고, 배관기능사·에너지관리기능사 자격을 갖고 있어요. 바닥을 함부로 깨지 않고 한 번에 정확히 찾는 게 제 자부심입니다.</p>
+        <p>현장에서 배운 걸 누구나 이해할 수 있게 정리해 이곳에 올립니다. 우리 집 배관이 궁금하다면 편하게 물어보세요. 😄</p>
+        <a class="cta" href="#contact">
+          <span>견적 문의하기</span>
+          <span class="cta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </a>
+      </div>
+    </div>
+
+<main id="main" class="content">
+  <section class="articles" aria-labelledby="articles-heading">
+    <h2 id="articles-heading" class="section-label">시공 사례와 꿀팁</h2>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">바닥을 깨지 않고 난방 누수 찾기</h3>
+        <p class="post-sub">열화상 카메라 한 대로 아낀 공사비 340만 원</p>
+        <p class="post-excerpt">관리실에서 "아랫집 천장이 젖었다"는 연락을 받으면 대부분 거실 바닥 전체를 깨야 한다고 생각합니다. 이번 망원동 빌라 현장에서는 열화상 카메라와 청음 탐지기로 누수 지점을 지름 20cm 안으로 좁혔어요. 그 과정을 사진과 함께 정리했습니다. 🔍</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">겨울 오기 전에 꼭 할 일 ❄️</h3>
+        <p class="post-sub">동파 신고 41건을 받아 본 사람의 체크리스트</p>
+        <p class="post-excerpt">한파가 온 다음 날 아침이면 전화가 쉬지 않고 울립니다. 대부분은 10분이면 막을 수 있는 사고였어요. 계량기함 보온, 수도꼭지 똑똑 틀어 두기, 보일러 외출 모드까지, 올겨울 꼭 확인할 열 가지를 골랐습니다.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">1988년식 아파트 급수관 전체 교체기</h3>
+        <p class="post-sub">녹물이 나오는 집, 아연도강관을 <code>PB관</code>으로</p>
+        <p class="post-excerpt">35년 된 아파트에서 녹물이 나온다는 의뢰를 받았습니다. 벽을 최소한으로 뜯고 3일 만에 급수관 전체를 바꾼 과정, 그리고 자재를 고를 때 제가 따지는 기준을 공유합니다.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">견적서 읽는 법</h3>
+        <p class="post-excerpt">"출장비 별도", "자재 일식", "부대공사"… 견적서에 적힌 말이 무슨 뜻인지 모르면 비교도 할 수 없습니다. 30년 동안 견적서를 써 온 입장에서, 손님이 꼭 물어봐야 할 질문을 정리했어요.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">욕실 배수구가 느려졌다면</h3>
+        <p class="post-sub">뚫어뻥 전에 확인할 세 가지</p>
+        <p class="post-excerpt">배수가 느린 건 대부분 머리카락과 비누 찌꺼기 때문이지만, 가끔은 배관 구배가 잘못돼 있기도 합니다. 집에서 직접 해 볼 수 있는 점검과 전문가를 불러야 할 신호를 구분해 드릴게요.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">보일러 교체, 언제 해야 할까</h3>
+        <p class="post-sub">10년 넘은 보일러가 보내는 신호들</p>
+        <p class="post-excerpt">수리비가 새 보일러 값의 절반을 넘기 시작하면 고민이 시작되죠. 소음, 점화 지연, 온수 온도 변화처럼 교체 시기를 알려 주는 신호와, 콘덴싱 보일러 지원금 신청 요령까지 담았습니다. ✨</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">변기 물이 멈추지 않을 때 🚽</h3>
+        <p class="post-sub">부품값 8천 원으로 끝나는 경우가 대부분</p>
+        <p class="post-excerpt">탱크 안에서 ‘쉬익’ 소리가 계속 난다면 볼탭이나 고무 플래퍼가 닳은 겁니다. 뚜껑을 열고 어디를 봐야 하는지, 철물점에서 어떤 부품을 사야 하는지 사진과 함께 순서대로 알려 드릴게요.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">싱크대 하수구 냄새 잡기</h3>
+        <p class="post-sub">트랩 하나 바꿨더니 사라진 냄새</p>
+        <p class="post-excerpt">주방에서 올라오는 하수 냄새는 대부분 배수 트랩이 말랐거나 이음부가 벌어져서 생깁니다. 3년 전 연남동 카페 현장에서 겪은 일을 예로, 냄새의 원인을 찾는 순서를 정리했어요.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">수압이 약할 때 확인할 다섯 곳</h3>
+        <p class="post-excerpt">샤워기만 약한지, 집 전체가 약한지에 따라 원인이 완전히 달라집니다. 감압 밸브, 정수기 필터, 수전 카트리지까지, 출장 부르기 전에 직접 확인해 볼 수 있는 곳들을 골랐습니다.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post">
+      <a href="#" class="post-link">
+        <h3 class="post-title">아랫집 천장이 젖었어요 💧</h3>
+        <p class="post-sub">누수 책임, 보험, 공사 순서 한 번에 정리</p>
+        <p class="post-excerpt">윗집과 아랫집 사이 누수는 기술보다 사람 사이 문제가 더 어렵습니다. 원인 확인부터 일상생활배상책임보험 청구, 공사 일정 조율까지 지난 10년간 겪은 사례로 풀어 봤어요.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post post-hidden" hidden>
+      <a href="#" class="post-link">
+        <h3 class="post-title">30년 동안 버리지 못한 공구들</h3>
+        <p class="post-excerpt">견습 시절 선배에게 물려받은 파이프렌치부터, 1998년에 산 첫 토치까지. 공구 하나하나에 얽힌 현장 이야기를 모았습니다.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post post-hidden" hidden>
+      <a href="#" class="post-link">
+        <h3 class="post-title">견습생에게 처음 가르치는 세 가지</h3>
+        <p class="post-excerpt">공구보다 먼저 가르치는 건 인사, 덮개, 그리고 사진입니다. 왜 그런지 이야기해 볼게요.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post post-hidden" hidden>
+      <a href="#" class="post-link">
+        <h3 class="post-title">PB관, XL관, 동관 — 무엇이 다를까</h3>
+        <p class="post-sub">자재별 수명과 가격 비교</p>
+        <p class="post-excerpt">배관 자재마다 장단점이 분명합니다. 현장에서 직접 써 본 경험으로 어떤 집에 어떤 자재가 맞는지 표로 정리했어요.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post post-hidden" hidden>
+      <a href="#" class="post-link">
+        <h3 class="post-title">한파 다음 날 걸려온 전화 41통</h3>
+        <p class="post-excerpt">2023년 1월, 영하 17도가 찍힌 다음 날의 하루를 시간 순서대로 기록했습니다. 동파 현장 열두 곳을 돌며 배운 것들.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post post-hidden" hidden>
+      <a href="#" class="post-link">
+        <h3 class="post-title">가게를 연 지 10년, 장부를 펼쳐 보며</h3>
+        <p class="post-excerpt">2011년 망원동에 가게를 열고 처음 1년 동안 받은 의뢰는 212건이었습니다. 10년 치 장부로 본 동네와 일의 변화.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <article class="post post-hidden" hidden>
+      <a href="#" class="post-link">
+        <h3 class="post-title">세탁기 배수 역류, 원인은 바닥 배수구</h3>
+        <p class="post-excerpt">다용도실 바닥으로 물이 넘친다면 세탁기보다 배수구 쪽을 먼저 봐야 합니다. 구조와 해결법을 정리했어요.</p>
+        <span class="read-more">더 읽기<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </article>
+
+    <div class="show-more-wrap">
+      <button class="show-more" type="button">
+        <span class="show-more-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></span>
+        <span>더 보기</span>
+      </button>
+    </div>
+  </section>
+</main>
+    </div>
+
+    <aside class="col-side">
+    <div class="hero-side">
+      <h2 class="section-label">분야별로 보기</h2>
+      <ul class="pills">
+        <li><a href="#">누수 탐지</a></li>
+        <li><a href="#">보일러</a></li>
+        <li><a href="#">급수관</a></li>
+        <li><a href="#">배수·하수</a></li>
+        <li><a href="#">욕실</a></li>
+        <li><a href="#">동파</a></li>
+        <li><a href="#">공구</a></li>
+        <li><a href="#">주방</a></li>
+        <li><a href="#">수전</a></li>
+        <li><a href="#">견적</a></li>
+        <li><a href="#">일반</a></li>
+      </ul>
+    </div>
+    <div class="popular" aria-labelledby="popular-heading">
+    <div class="popular-sticky">
+      <h2 id="popular-heading" class="section-label">많이 본 글</h2>
+      <ul class="popular-list">
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>누수 탐지 완벽 가이드</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>계량기 동파 응급처치</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>보일러 에러코드 총정리</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>수전 교체, 혼자 해도 될까?</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>변기 물이 계속 흐를 때</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>PB관과 XL관의 차이</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>윗집 누수, 누구 책임일까</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>싱크대 냄새 잡는 법</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>수압이 약할 때 확인할 곳</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="18" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>겨울철 보일러 외출 모드 쓰는 법</a></li>
+      </ul>
+    </div>
+    </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="site-footer" id="contact">
+  <svg class="footer-hills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V70c120-40 220-60 340-30s200 50 320 10 220-70 360-40 260 60 420 20V120Z"/></svg>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="logo" href="#"><span class="logo-first">박정수</span><span class="logo-mark" aria-hidden="true"><svg width="14" height="12" viewBox="0 0 14 12" fill="none"><path d="M1.8 4.2c.7 1.2 1.4 2.4 2 3.6.3.5.6 1.6 1 2 .9.8 1.5.5 2-.7.3-.9.4-2 .8-2.9.3-1 1.7.6 2.2.9.5.4 3.8 2.5 3.1.6-.2-.6-.3-1.3-.4-1.9-.1-.6-.4-1.4-.4-2.1 0-.8-.4-1.5-.4-2.3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="logo-last">설비</span></a>
+      <p class="footer-note">고마워요, 끝까지 읽어 주셔서!<br><span class="handwritten">— 정수 올림</span></p>
+      <p class="copyright">© 2011–2026 정수설비. 사업자등록번호 000-00-00000 (예시)</p>
+    </div>
+    <div class="footer-col">
+      <h3>연락처</h3>
+      <ul>
+        <li>☎ 010-0000-0000</li>
+        <li><a href="mailto:jeongsu@example.com">jeongsu@example.com</a></li>
+        <li>서울 마포구 망원동 (예시 주소)</li>
+        <li>평일 08:00–19:00 · 긴급 출동 24시간</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>서비스</h3>
+      <ul>
+        <li>누수 탐지 (열화상·청음)</li>
+        <li>급수·난방 배관 교체</li>
+        <li>보일러 설치·수리</li>
+        <li>욕실·주방 배수 공사</li>
+        <li>동파 긴급 출동</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>둘러보기</h3>
+      <ul>
+        <li><a href="#">시공 사례</a></li>
+        <li><a href="#">꿀팁 모음</a></li>
+        <li><a href="#">자격·경력</a></li>
+        <li><a href="#">RSS</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<a href="../index.html" style="position:fixed;z-index:9999;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);padding:8px 14px;border-radius:999px;background:#1f2328;color:#fff;font:600 13px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)">← 시안 목록</a>
+</body>
+</html>

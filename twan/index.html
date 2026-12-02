@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>박정수 – 배관수리공</title>
+  <meta name="description" content="픽셀 스타일로 꾸민 배관수리공 박정수의 포트폴리오 (더미 데이터)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Exo+2:ital,wght@0,400;0,700;0,900;1,400&family=Cabin:wght@400;700&family=Do+Hyeon&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 좌상단 픽셀 ID 카드 -->
+<a class="id-card" href="#" aria-label="박정수 홈">
+  <canvas class="id-avatar" width="20" height="14" aria-hidden="true"></canvas>
+  <span class="id-name">박정수</span>
+  <span class="id-meta">+82<br>2026<br>배관수리공</span>
+</a>
+
+<!-- 넓은 화면: 메뉴와 연락처를 바로 노출 (레퍼런스 동작) -->
+<nav class="desk-nav" aria-label="메뉴">
+  <p class="desk-label">메뉴</p>
+  <a href="#work">시공 사례</a>
+  <a href="#" data-open="about">소개</a>
+  <a href="#" data-open="career">현장 일지</a>
+</nav>
+<nav class="desk-contact" aria-label="연락처">
+  <a href="#" data-open="contact">전화</a>
+  <a href="mailto:jeongsu@example.com">이메일</a>
+  <a href="#" data-open="career">이력서</a>
+</nav>
+
+<button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<nav class="menu" aria-label="메뉴" hidden>
+  <p class="menu-label">메뉴</p>
+  <ul class="menu-links">
+    <li><a href="#work">시공 사례</a></li>
+    <li><a href="#" data-open="about">소개</a></li>
+    <li><a href="#" data-open="career">현장 일지</a></li>
+  </ul>
+  <div class="menu-contact">
+    <p class="menu-label">연락처</p>
+    <a href="#" data-open="contact">전화</a>
+    <a href="mailto:jeongsu@example.com">이메일</a>
+    <a href="#" data-open="career">이력서</a>
+  </div>
+</nav>
+
+<main>
+  <!-- 픽셀 방 (스크롤 시 확대) -->
+  <section class="room" aria-label="작업실">
+    <div class="room-sticky">
+      <div class="scene">
+        <canvas class="scene-canvas" width="240" height="160" role="img" aria-label="창밖으로 노을 진 도시가 보이는 작업실. 책상에 노트북, 벽에 보일러와 구리 배관이 있다."></canvas>
+
+        <button class="hotspot" style="--x:49.6%; --y:52%" data-open="work" aria-label="노트북: 시공 사례 보기"><span class="arrow"></span></button>
+        <button class="hotspot" style="--x:34.2%; --y:55%" data-open="about" aria-label="액자 화면: 소개 보기"><span class="arrow"></span></button>
+        <button class="hotspot" style="--x:60.6%; --y:61%" data-open="contact" aria-label="휴대폰: 연락처 보기"><span class="arrow"></span></button>
+        <button class="hotspot" style="--x:88%; --y:33%" data-open="career" aria-label="보일러 화면: 경력 보기"><span class="arrow"></span></button>
+      </div>
+
+      <div class="dialog intro" role="dialog" aria-label="인사">
+        <h1>안녕하세요, 배관수리공 박정수입니다</h1>
+        <p>30년 동안 집집마다 물길을 고쳐 왔어요.<br>아래로 스크롤하면 시공 사례를, 방 안의 파란 화면을 누르면 더 많은 이야기를 볼 수 있어요.</p>
+      </div>
+
+      <canvas class="walker" width="14" height="22" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <!-- 시공 사례 보드 -->
+  <section class="work" id="work" aria-labelledby="work-title">
+    <h2 id="work-title">시공 사례</h2>
+    <div class="board">
+      <div class="cards">
+        <a class="card" href="#" data-open="p1">
+          <div class="thumb">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="열화상 화면에 바닥 아래 난방 배관의 누수 지점이 붉게 표시된 모습">
+              <defs><radialGradient id="heat" cx="62%" cy="58%" r="45%"><stop offset="0" stop-color="#fff2a8"/><stop offset=".25" stop-color="#ff9a2e"/><stop offset=".55" stop-color="#d0306a"/><stop offset="1" stop-color="#2a1a6a"/></radialGradient></defs>
+              <rect width="400" height="260" fill="#1b1e2a"/>
+              <rect x="70" y="30" width="260" height="200" rx="14" fill="#2b2f3d"/>
+              <rect x="86" y="46" width="228" height="150" rx="4" fill="url(#heat)"/>
+              <g stroke="#ffd36a" stroke-width="5" fill="none" opacity=".75"><path d="M96 80h200M96 120h200M96 160h200M296 80v40M96 120v40"/></g>
+              <circle cx="228" cy="132" r="14" fill="none" stroke="#fff" stroke-width="3"/>
+              <path d="M222 132h12M228 126v12" stroke="#fff" stroke-width="3"/>
+              <text x="96" y="214" fill="#c9d1e0" font-family="Exo 2, sans-serif" font-size="14">34.6°C · LEAK</text>
+              <rect x="0" y="230" width="400" height="30" fill="#8a7a6a"/>
+            </svg>
+          </div>
+          <h3>망원동 빌라 난방 누수 탐지</h3>
+          <p class="desc">열화상 카메라와 청음 탐지기로 바닥을 깨지 않고 누수 지점을 찾은 현장.</p>
+          <p class="tags">누수 탐지 · 열화상 진단</p>
+        </a>
+        <a class="card" href="#" data-open="p2">
+          <div class="thumb">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="벽을 열고 새 흰색 PB 급수관과 구리 분배기를 연결한 모습">
+              <rect width="400" height="260" fill="#d9d2c4"/>
+              <rect x="40" y="20" width="320" height="220" fill="#b9ad98"/>
+              <rect x="60" y="36" width="280" height="190" fill="#8f826c"/>
+              <g stroke="#f4f1ea" stroke-width="12" stroke-linecap="round" fill="none"><path d="M100 40v120q0 30 30 30h40M150 40v100q0 20 20 20h60M300 40v150"/></g>
+              <g stroke="#3b7be0" stroke-width="12" stroke-linecap="round" fill="none"><path d="M124 40v90q0 20 20 20h20"/></g>
+              <rect x="160" y="170" width="120" height="26" rx="6" fill="#c47a3a"/>
+              <g fill="#e09a5a"><rect x="172" y="160" width="14" height="46" rx="3"/><rect x="204" y="160" width="14" height="46" rx="3"/><rect x="236" y="160" width="14" height="46" rx="3"/></g>
+              <rect x="0" y="236" width="400" height="24" fill="#6f655c"/>
+            </svg>
+          </div>
+          <h3>1988년식 아파트 급수관 교체</h3>
+          <p class="desc">녹물이 나오던 아연도강관을 PB관으로 전체 교체. 벽 철거를 최소화해 3일 만에 마무리.</p>
+          <p class="tags">급수 배관 · 리모델링</p>
+        </a>
+        <a class="card" href="#" data-open="p3">
+          <div class="thumb">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="타일 바닥을 열어 회색 배수관의 기울기를 다시 잡은 상가 화장실">
+              <rect width="400" height="260" fill="#e7ecef"/>
+              <g fill="#cfd8de"><rect x="0" y="0" width="98" height="98"/><rect x="102" y="0" width="98" height="98"/><rect x="204" y="0" width="98" height="98"/><rect x="306" y="0" width="98" height="98"/></g>
+              <rect x="0" y="120" width="400" height="140" fill="#5b5148"/>
+              <path d="M30 150L370 196" stroke="#9aa3ab" stroke-width="26" stroke-linecap="round"/>
+              <path d="M30 150L370 196" stroke="#c3cad0" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+              <rect x="250" y="190" width="70" height="12" rx="3" fill="#f2c14e" transform="rotate(7 285 196)"/>
+              <circle cx="276" cy="195" r="4" fill="#3b8f5a"/>
+              <text x="30" y="240" fill="#e8e2d6" font-family="Exo 2, sans-serif" font-size="14">구배 2% 확보</text>
+            </svg>
+          </div>
+          <h3>상가 화장실 배수 개선</h3>
+          <p class="desc">잘못된 배관 기울기 때문에 생기던 역류를 재시공으로 해결한 홍대 상가 현장.</p>
+          <p class="tags">배수 · 상업 공간 · 재시공</p>
+        </a>
+        <a class="card" href="#" data-open="p4">
+          <div class="thumb">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="다용도실 벽에 새로 설치한 흰색 콘덴싱 보일러와 구리 배관">
+              <rect width="400" height="260" fill="#efe7d8"/>
+              <rect x="0" y="210" width="400" height="50" fill="#a89580"/>
+              <rect x="140" y="30" width="120" height="150" rx="10" fill="#fbfaf6" stroke="#d9d0c0" stroke-width="3"/>
+              <rect x="166" y="60" width="68" height="26" rx="4" fill="#3b6fd8"/>
+              <text x="200" y="79" fill="#cfe0ff" font-family="Exo 2, sans-serif" font-size="15" text-anchor="middle">55°C</text>
+              <circle cx="180" cy="110" r="7" fill="#d9d0c0"/><circle cx="220" cy="110" r="7" fill="#d9d0c0"/>
+              <g stroke="#c47a3a" stroke-width="9" fill="none"><path d="M166 180v40M188 180v40M212 180v40M234 180v40"/></g>
+              <rect x="190" y="4" width="20" height="28" fill="#b9b1a4"/>
+            </svg>
+          </div>
+          <h3>단독주택 콘덴싱 보일러 시공</h3>
+          <p class="desc">20년 된 기름보일러를 철거하고 콘덴싱 가스보일러와 분배기를 새로 설치.</p>
+          <p class="tags">보일러 · 난방 설비</p>
+        </a>
+        <a class="card" href="#" data-open="p5">
+          <div class="thumb">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="성에가 낀 계량기함 안에 새로 단 수도 계량기와 보온재">
+              <rect width="400" height="260" fill="#cfe3ee"/>
+              <rect x="80" y="40" width="240" height="180" rx="8" fill="#5f6e7a"/>
+              <rect x="96" y="56" width="208" height="148" rx="4" fill="#e9f2f7"/>
+              <rect x="40" y="128" width="320" height="16" fill="#c47a3a"/>
+              <circle cx="200" cy="130" r="40" fill="#2f5d9a"/><circle cx="200" cy="130" r="30" fill="#f4f1ea"/>
+              <path d="M200 130l14-12" stroke="#d03a2f" stroke-width="4" stroke-linecap="round"/>
+              <g fill="#fff" opacity=".85"><circle cx="110" cy="70" r="4"/><circle cx="290" cy="80" r="5"/><circle cx="130" cy="190" r="3"/><circle cx="280" cy="186" r="4"/></g>
+              <rect x="40" y="150" width="60" height="30" rx="6" fill="#f2c14e" opacity=".9"/><rect x="300" y="150" width="60" height="30" rx="6" fill="#f2c14e" opacity=".9"/>
+              <text x="20" y="246" fill="#2f3e4e" font-family="Exo 2, sans-serif" font-size="14">-17°C</text>
+            </svg>
+          </div>
+          <h3>동파된 계량기 긴급 교체</h3>
+          <p class="desc">영하 17도 한파 다음 날, 빌라 6세대 계량기를 하루 만에 모두 교체하고 보온재로 다시 감싼 현장.</p>
+          <p class="tags">동파 · 긴급 출동</p>
+        </a>
+        <a class="card" href="#" data-open="p6">
+          <div class="thumb">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="스테인리스 개수대 아래 새로 설치한 그리스트랩과 배수관">
+              <rect width="400" height="260" fill="#efe7d8"/>
+              <rect x="0" y="40" width="400" height="30" fill="#c9ccd1"/><rect x="0" y="70" width="400" height="10" fill="#9aa0a8"/>
+              <rect x="60" y="80" width="280" height="150" fill="#8a7a66"/>
+              <rect x="140" y="150" width="120" height="70" rx="6" fill="#b9bec5" stroke="#7d848c" stroke-width="3"/>
+              <rect x="150" y="140" width="100" height="14" rx="3" fill="#d4d8dd"/>
+              <path d="M200 80v60M260 185h80" stroke="#9aa3ab" stroke-width="14"/>
+              <text x="160" y="196" fill="#2f3e4e" font-family="Exo 2, sans-serif" font-size="13">GREASE</text>
+              <rect x="0" y="230" width="400" height="30" fill="#6f655c"/>
+            </svg>
+          </div>
+          <h3>카페 주방 그리스트랩 설치</h3>
+          <p class="desc">기름 때문에 매달 막히던 연남동 카페 주방에 그리스트랩을 달고 배수관 경로를 새로 잡았습니다.</p>
+          <p class="tags">배수 · 상업 공간</p>
+        </a>
+        <a class="card" href="#" data-open="p7">
+          <div class="thumb">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="흰 타일 벽에 새로 단 크롬 샤워 수전과 해바라기 샤워기">
+              <rect width="400" height="260" fill="#f4f6f7"/>
+              <g stroke="#dfe4e7" stroke-width="2"><path d="M0 65h400M0 130h400M0 195h400M100 0v260M200 0v260M300 0v260"/></g>
+              <path d="M200 60v100" stroke="#b8c0c8" stroke-width="10"/>
+              <rect x="150" y="40" width="100" height="14" rx="7" fill="#c9d0d6"/>
+              <g fill="#7cc0d8" opacity=".7"><rect x="160" y="62" width="3" height="40"/><rect x="180" y="62" width="3" height="56"/><rect x="220" y="62" width="3" height="46"/><rect x="238" y="62" width="3" height="36"/></g>
+              <rect x="160" y="160" width="80" height="30" rx="8" fill="#d6dbe0" stroke="#9aa3ab" stroke-width="2"/>
+              <circle cx="178" cy="175" r="7" fill="#d03a2f"/><circle cx="222" cy="175" r="7" fill="#3b6fd8"/>
+              <rect x="0" y="230" width="400" height="30" fill="#c9ccd1"/>
+            </svg>
+          </div>
+          <h3>욕실 수전·샤워 배관 리모델링</h3>
+          <p class="desc">노후된 매립 수전을 걷어 내고 온도 조절식 샤워 수전과 새 온·냉수 배관으로 교체한 아파트 욕실.</p>
+          <p class="tags">욕실 · 수전 교체</p>
+        </a>
+        <a class="card" href="#" data-open="p8">
+          <div class="thumb">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="한옥 기와지붕 아래 마당을 파고 새 배관을 묻는 모습">
+              <rect width="400" height="260" fill="#cfe0ea"/>
+              <path d="M20 90L200 30 380 90Z" fill="#3e4a55"/>
+              <path d="M10 92q190-30 380 0" stroke="#2b343c" stroke-width="10" fill="none"/>
+              <rect x="60" y="92" width="280" height="80" fill="#e8dcc4"/>
+              <g fill="#8a5a33"><rect x="60" y="92" width="12" height="80"/><rect x="194" y="92" width="12" height="80"/><rect x="328" y="92" width="12" height="80"/></g>
+              <rect x="0" y="172" width="400" height="88" fill="#a88a68"/>
+              <path d="M0 210h400" stroke="#6f5338" stroke-width="30"/>
+              <path d="M0 210h400" stroke="#f4f1ea" stroke-width="10"/>
+              <rect x="250" y="190" width="40" height="40" fill="#c47a3a"/>
+            </svg>
+          </div>
+          <h3>오래된 한옥 급수 배관 정비</h3>
+          <p class="desc">서촌 한옥의 마당 아래로 지나던 녹슨 배관을 걷어 내고, 동파에 강한 경로로 새로 묻었습니다.</p>
+          <p class="tags">급수 배관 · 한옥</p>
+        </a>
+      </div>
+    </div>
+    <div class="board-legs" aria-hidden="true"><span></span><span></span></div>
+  </section>
+</main>
+
+<!-- 팝업 대화상자 -->
+<div class="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="dialog modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" data-close aria-label="닫기">×</button>
+    <div class="modal-content"></div>
+  </div>
+</div>
+
+<template id="tpl-about">
+  <h2 id="modal-title">저는요</h2>
+  <p>1974년 전북 익산에서 태어나 1996년 서울 아현동 설비 가게 견습공으로 일을 시작했습니다. 2011년부터 마포구 망원동에서 ‘정수설비’를 운영하고 있어요.</p>
+  <p>누수 탐지, 급수·난방 배관, 보일러 시공이 주 분야입니다. 주말엔 북한산에 오르고, 동네 집수리 봉사단에서 자문을 맡고 있어요.</p>
+  <p>좌우명은 “바닥은 한 번만 깬다.” 견습생에게는 공구보다 먼저 인사, 바닥 덮개, 작업 전후 사진을 가르칩니다.</p>
+  <ul class="timeline">
+    <li><b>자격</b> 배관기능사 · 에너지관리기능사 · 가스기능사</li>
+    <li><b>장비</b> 열화상 카메라, 청음식 누수 탐지기, 내시경 카메라</li>
+    <li><b>지역</b> 마포 · 서대문 · 은평 · 용산</li>
+  </ul>
+</template>
+<template id="tpl-career">
+  <h2 id="modal-title">현장 일지</h2>
+  <ul class="timeline">
+    <li><b>2011–현재</b> 정수설비 대표 · 누적 시공 약 4,800건</li>
+    <li><b>2009</b> 에너지관리기능사 취득</li>
+    <li><b>2003–2011</b> 한강설비 반장 · 아파트 단지 유지보수</li>
+    <li><b>2002</b> 배관기능사 취득</li>
+    <li><b>1996–2003</b> 아현설비 견습공 → 기사</li>
+  </ul>
+  <h2 style="margin-top:14px">최근 일지</h2>
+  <ul class="timeline">
+    <li><b>11.28</b> 망원동 빌라 난방 누수 탐지 · 바닥 1칸 보수</li>
+    <li><b>11.24</b> 합정동 상가 변기 교체 2대</li>
+    <li><b>11.19</b> 성산동 아파트 보일러 분배기 교체</li>
+    <li><b>11.12</b> 견습생 둘과 동파 대비 계량기 점검 순회</li>
+  </ul>
+</template>
+<template id="tpl-contact">
+  <h2 id="modal-title">연락처</h2>
+  <p>☎ 010-0000-0000 (예시 번호)<br>✉ jeongsu@example.com<br>📍 서울 마포구 망원동 (예시 주소)</p>
+  <p>평일 08:00–19:00 · 동파·누수 긴급 출동은 24시간 받아요.</p>
+</template>
+<template id="tpl-work">
+  <h2 id="modal-title">시공 사례</h2>
+  <p>노트북에는 지난 현장 사진이 가득해요. 아래 보드에서 대표 사례 네 가지를 골라 보세요.</p>
+  <p><a href="#work" data-close>보드로 이동 →</a></p>
+</template>
+
+<script src="script.js"></script>
+<a href="../index.html" style="position:fixed;z-index:9999;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);padding:8px 14px;border-radius:999px;background:#1f2328;color:#fff;font:600 13px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)">← 시안 목록</a>
+</body>
+</html>

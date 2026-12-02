@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>박정수 — 배관수리공</title>
+  <meta name="description" content="30년 차 배관수리공 박정수의 개인 사이트 (더미 데이터)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1b1a19" media="(prefers-color-scheme: dark)">
+  <script>
+    // 레퍼런스와 같은 방식: localStorage 'theme'(기본 system) → html.dark 클래스
+    (function () {
+      var root = document.documentElement;
+      function apply(mode) {
+        var dark = mode === 'dark' || (mode === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        root.classList.toggle('dark', dark);
+        root.classList.toggle('light', !dark);
+        root.style.colorScheme = dark ? 'dark' : 'light';
+      }
+      var mode = 'system';
+      try { mode = localStorage.getItem('theme') || 'system'; } catch (e) {}
+      apply(mode);
+      matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+        var m = 'system';
+        try { m = localStorage.getItem('theme') || 'system'; } catch (e) {}
+        apply(m);
+      });
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+<main class="site-shell">
+  <article class="content-frame">
+    <div class="home-layout">
+      <div class="home-copy">
+        <h1 class="site-title">
+          <a href="#" class="site-title-link"><span class="site-title-at">@</span>jeongsu.plumb</a>
+        </h1>
+
+        <section class="bio-section" aria-label="소개">
+          <div class="bio-toggle">
+            <span>소개</span>
+            <div class="bio-toggle-options" aria-label="소개 길이">
+              <button type="button" aria-controls="bio-content" aria-pressed="true" data-bio="default">짧게</button>
+              <button type="button" aria-controls="bio-content" aria-pressed="false" data-bio="long">길게</button>
+            </div>
+          </div>
+
+          <div id="bio-content">
+            <div class="bio-panel" data-panel="default">
+              <p class="content-paragraph">저는 배관수리공이자 기록하는 사람입니다. 서울 마포에서 <a href="#" class="content-link">정수설비</a>를 운영하며 누수 탐지와 급수·난방 배관 공사를 합니다. 1996년 견습공으로 시작해 올해로 30년째 현장에 있고, 그 절반은 후배들을 가르치며 보냈어요.</p>
+              <p class="content-paragraph">제 일의 목표는 벽 속, 바닥 밑처럼 보이지 않는 곳을 누구나 이해할 수 있게 만드는 것입니다. 가게를 같이 꾸리는 아내의 남편이고, 대학생 아들 둘의 아버지이며, 주말마다 북한산에 오릅니다. 동네 집수리 봉사단에도 <a href="mailto:jeongsu@example.com" class="content-link">자문</a>을 하고 있어요.</p>
+            </div>
+            <div class="bio-panel" data-panel="long" hidden>
+              <p class="content-paragraph">1974년 전북 익산에서 태어났습니다. 아버지는 철물점을 하셨고, 저는 가게 뒤편에서 파이프 커터 돌아가는 소리를 들으며 자랐어요. 군 제대 후인 1996년, 서울 아현동 설비 가게에 견습공으로 들어간 게 이 일의 시작이었습니다.</p>
+              <p class="content-paragraph">처음 5년은 땅을 파고 동관을 나르는 일이 전부였습니다. 2002년 배관기능사, 2009년 에너지관리기능사 자격을 땄고, 2011년 마포구 망원동에 <a href="#" class="content-link">정수설비</a>를 차렸습니다. 지금까지 약 4,800건의 현장을 다녀왔어요.</p>
+              <p class="content-paragraph">요즘은 열화상 카메라와 청음식 탐지기로 누수 위치를 찾는 일이 가장 많습니다. 바닥을 함부로 깨지 않고 한 번에 정확히 찾는 것, 그게 제 자부심이에요.</p>
+              <p class="content-paragraph">일이 끝나면 현장에서 배운 것을 글로 남깁니다. 손님이 이해하지 못하는 견적서는 좋은 견적서가 아니라고 믿기 때문입니다. 질문은 언제든 <a href="mailto:jeongsu@example.com" class="content-link">메일</a>로 보내 주세요.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="writing-index">
+          <section aria-labelledby="notes-heading">
+            <h2 id="notes-heading">노트</h2>
+            <ul class="notes-list">
+              <li><a href="#">내가 믿는 것들</a></li>
+              <li><a href="#">누수 이해하기</a></li>
+              <li><a href="#">겨울철 동파 예방</a></li>
+              <li><a href="#">보일러 기초</a></li>
+              <li><a href="#">견적서 읽는 법</a></li>
+              <li><a href="#">배관 자재 고르기</a></li>
+              <li><a href="#">후배 가르치기</a></li>
+              <li><a href="#">현장 안전</a></li>
+              <li><a href="#">오래된 집 고치기</a></li>
+              <li><a href="#">공구 이야기</a></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="blogs-heading">
+            <h2 id="blogs-heading">현장 일지</h2>
+            <div class="blogs-list">
+              <a class="blog-row" href="#"><span>윗집 누수, 범인은 욕조 배수구였다</span><time datetime="2026-11">2026년 11월</time></a>
+              <a class="blog-row" href="#"><span>바닥을 깨지 않고 난방 배관 누수 찾기</span><time datetime="2026-09">2026년 9월</time></a>
+              <a class="blog-row" href="#"><span>1988년식 아파트 급수관 전체 교체기</span><time datetime="2026-05">2026년 5월</time></a>
+              <a class="blog-row" href="#"><span>견습생에게 처음 가르치는 세 가지</span><time datetime="2025-12">2025년 12월</time></a>
+              <a class="blog-row" href="#"><span>30년 동안 버리지 못한 공구들</span><time datetime="2025-08">2025년 8월</time></a>
+              <a class="blog-row" href="#"><span>PB관, XL관, 동관 — 무엇이 다를까</span><time datetime="2024-02">2024년 2월</time></a>
+              <a class="blog-row" href="#"><span>한파 다음 날 걸려온 전화 41통</span><time datetime="2023-01">2023년 1월</time></a>
+              <a class="blog-row" href="#"><span>가게를 연 지 10년, 장부를 펼쳐 보며</span><time datetime="2021-04">2021년 4월</time></a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <aside class="home-visual">
+        <div class="home-painting" role="img" aria-label="북한산 능선과 남산타워, 한강 다리와 강변 꽃길, 들판이 붓터치로 그려진 일러스트">
+          <svg viewBox="0 0 816 1488" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="-100" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
+                <stop offset="0.05" stop-color="#6aaedb"/>
+                <stop offset="0.35" stop-color="#7ab8e0"/>
+                <stop offset="0.7" stop-color="#9ccbe6"/>
+                <stop offset="0.95" stop-color="#b9dcec"/>
+              </linearGradient>
+              <linearGradient id="river" x1="0" y1="900" x2="0" y2="1040" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#7fb6dc"/>
+                <stop offset="1" stop-color="#3f7fb8"/>
+              </linearGradient>
+              <filter id="brush" x="-5%" y="-5%" width="110%" height="110%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.02 0.09" numOctaves="2" seed="3"/>
+                <feDisplacementMap in="SourceGraphic" scale="9"/>
+              </filter>
+            </defs>
+            <rect x="-100" y="-100" width="1016" height="1300" fill="url(#sky)"/>
+            <!-- 붓결 하늘 -->
+            <g stroke="#e9f4fb" stroke-width="4" stroke-linecap="round" opacity="0.55">
+              <path d="M40 90l60-18M300 60l90-24M560 120l70-20M120 420l80-22M600 380l60-16M380 300l50-14M60 640l70-20M700 560l50-14"/>
+            </g>
+            <g opacity="0.4" filter="url(#brush)">
+              <path d="M-50 160C160 120 420 80 860 30L860 70C520 120 240 170-50 220Z" fill="#8cc2e4"/>
+            </g>
+            <!-- 구름 -->
+            <g class="home-painting-clouds" filter="url(#brush)">
+              <path d="M-40 260c10-70 110-90 150-40 30-60 150-60 180 10 60-10 100 40 70 80H-60c-40-20-10-60 20-50z" fill="#fbf6ec"/>
+              <path d="M460 190c20-60 120-70 160-20 40-50 150-30 160 40 50 10 60 60 20 80H430c-40-20-20-90 30-100z" fill="#fbf6ec"/>
+              <path d="M520 560c20-50 110-60 140-20 30-40 130-26 140 30 40 6 50 50 16 64H500c-36-16-20-70 20-74z" fill="#fbf6ec"/>
+              <path d="M30 600c14-36 80-44 104-14 22-28 90-20 98 18 28 4 34 34 10 44H20c-26-10-16-46 10-48z" fill="#fbf6ec" opacity="0.9"/>
+            </g>
+            <!-- 북한산 능선 -->
+            <g filter="url(#brush)">
+              <path d="M-60 760L40 660 110 700 200 580 260 630 330 520 390 570 450 500 530 610 610 570 700 660 770 620 880 700V880H-60Z" fill="#7d9bb4"/>
+              <path d="M-60 800L80 720 170 760 260 690 360 750 460 680 560 750 660 710 760 770 880 740V900H-60Z" fill="#5d8a6a"/>
+            </g>
+            <!-- 남산타워 -->
+            <g>
+              <path d="M600 840V700" stroke="#e8e2d6" stroke-width="8"/>
+              <path d="M600 700V650" stroke="#d84a3a" stroke-width="4"/>
+              <rect x="584" y="700" width="32" height="18" rx="6" fill="#f2efe8"/>
+              <rect x="590" y="718" width="20" height="10" fill="#c7c1b6"/>
+            </g>
+            <!-- 도시 -->
+            <g>
+              <rect x="20" y="760" width="56" height="140" fill="#26405f"/><rect x="80" y="800" width="44" height="100" fill="#f2efe8"/>
+              <rect x="128" y="740" width="40" height="160" fill="#e8a33a"/><rect x="172" y="790" width="60" height="110" fill="#4f8f6f"/>
+              <rect x="236" y="720" width="34" height="180" fill="#2f5f9a"/><rect x="274" y="780" width="50" height="120" fill="#d94b4b"/>
+              <rect x="330" y="760" width="40" height="140" fill="#f4e9d0"/><rect x="374" y="700" width="38" height="200" fill="#1f3550"/>
+              <rect x="416" y="780" width="56" height="120" fill="#7cc0d8"/><rect x="476" y="750" width="40" height="150" fill="#f2c14e"/>
+              <rect x="520" y="800" width="50" height="100" fill="#e8e2d6"/><rect x="640" y="770" width="44" height="130" fill="#355d8c"/>
+              <rect x="688" y="740" width="40" height="160" fill="#e86a5f"/><rect x="732" y="790" width="70" height="110" fill="#f4efe4"/>
+              <g fill="#fff8e0" opacity="0.85">
+                <rect x="30" y="776" width="8" height="10"/><rect x="50" y="776" width="8" height="10"/><rect x="30" y="800" width="8" height="10"/><rect x="50" y="824" width="8" height="10"/>
+                <rect x="244" y="740" width="6" height="10"/><rect x="256" y="760" width="6" height="10"/><rect x="244" y="790" width="6" height="10"/>
+                <rect x="384" y="720" width="6" height="10"/><rect x="396" y="744" width="6" height="10"/><rect x="384" y="776" width="6" height="10"/>
+                <rect x="650" y="790" width="8" height="10"/><rect x="666" y="814" width="8" height="10"/>
+              </g>
+              <g fill="#3a3a3a" opacity="0.25"><rect x="86" y="812" width="32" height="4"/><rect x="86" y="830" width="32" height="4"/><rect x="336" y="776" width="28" height="4"/><rect x="526" y="816" width="38" height="4"/><rect x="738" y="806" width="58" height="4"/></g>
+            </g>
+            <!-- 강변 나무 -->
+            <g filter="url(#brush)">
+              <path d="M-40 920c20-50 80-60 110-30 30-40 100-30 120 10 30-30 90-20 110 20 30-40 110-40 130 0 30-30 90-30 110 10 30-30 100-30 120 10 20-20 70-20 100 0V960H-40Z" fill="#3f8a4f"/>
+              <g fill="#f08aa8"><circle cx="70" cy="905" r="16"/><circle cx="330" cy="900" r="14"/><circle cx="560" cy="908" r="16"/><circle cx="760" cy="902" r="14"/></g>
+              <g fill="#e8463e"><circle cx="190" cy="912" r="12"/><circle cx="450" cy="914" r="11"/><circle cx="680" cy="912" r="12"/></g>
+              <g fill="#f6c94a"><circle cx="260" cy="916" r="10"/><circle cx="620" cy="918" r="9"/></g>
+            </g>
+            <!-- 한강 -->
+            <rect x="-40" y="955" width="900" height="130" fill="url(#river)"/>
+            <g stroke="#d7ecf8" stroke-width="5" stroke-linecap="round" opacity="0.6">
+              <path d="M40 990h120M260 1010h160M520 985h140M120 1050h110M440 1060h170M680 1030h90"/>
+            </g>
+            <!-- 다리 -->
+            <g fill="none" stroke="#2f3e4e" stroke-width="7">
+              <path d="M-20 970h860"/>
+              <path d="M120 970c60-60 140-60 200 0M320 970c60-60 140-60 200 0M520 970c60-60 140-60 200 0"/>
+            </g>
+            <!-- 들판 -->
+            <g filter="url(#brush)">
+              <path d="M-60 1120C120 1070 300 1100 480 1080S760 1060 880 1090V1600H-60Z" fill="#4f9a4a"/>
+              <path d="M-60 1200C160 1150 360 1190 560 1160S800 1150 880 1170V1600H-60Z" fill="#8fbf4a"/>
+              <path d="M-60 1300C200 1260 420 1310 640 1280S820 1270 880 1290V1600H-60Z" fill="#d9b84a"/>
+            </g>
+            <g stroke="#3f8a3a" stroke-width="3" opacity="0.5"><path d="M-20 1160l860-40M-20 1185l860-38M-20 1210l860-36"/></g>
+            <!-- 덤불과 풀 -->
+            <g class="home-painting-sway home-painting-bush">
+              <path d="M30 1240c10-50 70-70 110-40 30-30 90-16 96 30 20 10 20 40-10 46H40c-30-6-30-30-10-36z" fill="#2f7a3f"/>
+              <circle cx="80" cy="1230" r="12" fill="#f08aa8"/><circle cx="150" cy="1220" r="10" fill="#e8463e"/>
+            </g>
+            <g class="home-painting-sway home-painting-bush">
+              <path d="M590 1190c10-40 60-56 92-30 26-24 76-12 80 24 18 8 16 32-8 38H600c-26-6-26-26-10-32z" fill="#3a8a44"/>
+              <circle cx="640" cy="1180" r="10" fill="#f6c94a"/><circle cx="700" cy="1170" r="9" fill="#f08aa8"/>
+            </g>
+            <g class="home-painting-sway home-painting-wheat" stroke="#c9922a" stroke-width="6" stroke-linecap="round" fill="none">
+              <path d="M260 1488c-4-80 4-130 18-190M300 1488c0-90 10-140 30-200M340 1488c6-70 20-120 40-170M420 1488c-2-90 4-150 16-210M500 1488c-6-80-2-140 10-200M540 1488c2-70 12-120 30-180M600 1488c0-80 8-130 22-190"/>
+              <g stroke="#e8b23a" stroke-width="9"><path d="M276 1300l4-30M330 1290l4-28M378 1320l6-26M436 1280l2-30M510 1290l2-28M568 1310l6-26M620 1300l4-28"/></g>
+            </g>
+            <g class="home-painting-sway home-painting-grass" stroke="#2f6d2e" stroke-width="7" stroke-linecap="round" fill="none">
+              <path d="M40 1488c0-60 10-100 30-140M80 1488c4-70 18-110 40-150M120 1488c2-50 8-80 22-110M700 1488c-4-60-14-100-34-140M740 1488c-2-70-10-110-26-150M780 1488c0-50 8-90 24-120"/>
+            </g>
+            <g class="home-painting-sway home-painting-flower">
+              <circle cx="40" cy="1400" r="34" fill="#e8463e"/><circle cx="40" cy="1400" r="12" fill="#f6c94a"/>
+              <circle cx="190" cy="1420" r="22" fill="#d6338a"/><circle cx="190" cy="1420" r="8" fill="#f6c94a"/>
+              <circle cx="660" cy="1430" r="18" fill="#fbf6ec"/><circle cx="660" cy="1430" r="6" fill="#f6c94a"/>
+              <circle cx="760" cy="1390" r="14" fill="#e8463e"/>
+            </g>
+          </svg>
+        </div>
+      </aside>
+    </div>
+  </article>
+</main>
+<script src="script.js"></script>
+<a href="../index.html" style="position:fixed;z-index:9999;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);padding:8px 14px;border-radius:999px;background:#1f2328;color:#fff;font:600 13px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)">← 시안 목록</a>
+</body>
+</html>

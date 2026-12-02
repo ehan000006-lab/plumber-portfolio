@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박정수 포트폴리오 시안</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* 레이아웃: 제목 아래 시안 카드 3장, 좁으면 1열 */
+  :root {
+    --bg: #f6f5f2; --fg: #1f2328; --muted: #646a72; --card: #ffffff; --line: #e2e0da; --accent: #c4682c;
+    --font: "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #16181b; --fg: #eceae6; --muted: #a2a7ae; --card: #1f2226; --line: #33373c; --accent: #e8955c; color-scheme: dark; }
+  }
+  :root[data-theme="dark"] { --bg: #16181b; --fg: #eceae6; --muted: #a2a7ae; --card: #1f2226; --line: #33373c; --accent: #e8955c; color-scheme: dark; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font); word-break: keep-all; }
+  .wrap {
+    max-width: 1120px; margin: 0 auto;
+    padding-block: 48px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .eyebrow { font-size: 13px; letter-spacing: .08em; color: var(--accent); font-weight: 700; margin: 0 0 8px; }
+  h1 { font-size: clamp(26px, 4vw, 36px); margin: 0 0 10px; text-wrap: balance; }
+  .lead { color: var(--muted); font-size: 16px; line-height: 1.6; margin: 0 0 32px; max-width: 62ch; }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .card {
+    display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; overflow: hidden; text-decoration: none; color: inherit;
+    transition: transform .2s, box-shadow .2s;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgb(0 0 0 / .12); }
+  .card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .card img { display: block; width: 100%; max-width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
+  .body { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; }
+  .ref { font-size: 12px; color: var(--muted); }
+  .card h2 { font-size: 18px; margin: 0; }
+  .card p { font-size: 14px; line-height: 1.55; color: var(--muted); margin: 0; }
+  .open { margin-top: 8px; font-size: 14px; font-weight: 700; color: var(--accent); }
+  .note { margin-top: 28px; font-size: 13px; color: var(--muted); }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">레퍼런스 벤치마크 시안 3종</p>
+  <h1>배관수리공 박정수 포트폴리오</h1>
+  <p class="lead">52세, 30년 차 배관수리공을 주인공으로 한 개인 사이트 시안이에요. 레퍼런스 사이트 세 곳의 디자인을 하나씩 따라 만들었고, 내용은 모두 더미 데이터입니다. 카드를 누르면 시안이 열리고, 아래쪽 ‘시안 목록’ 버튼으로 돌아올 수 있어요.</p>
+
+  <div class="grid">
+    <a class="card" href="leerob/index.html">
+      <img src="thumb-leerob.jpg" alt="세리프 글꼴의 소개 글과 오른쪽 한강 일러스트가 있는 시안 화면">
+      <div class="body">
+        <span class="ref">레퍼런스: leerob.com</span>
+        <h2>박정수 노트</h2>
+        <p>세리프 본문, 짧게·길게 소개 전환, 노트와 현장 일지 목록. 화면이 넓으면 붓터치 일러스트가 붙어요.</p>
+        <span class="open">시안 열기 →</span>
+      </div>
+    </a>
+    <a class="card" href="josh/index.html">
+      <img src="thumb-josh.jpg" alt="밤하늘과 점선 무지개, 노란 점선 소개 카드가 있는 시안 화면">
+      <div class="body">
+        <span class="ref">레퍼런스: joshwcomeau.com</span>
+        <h2>박정수 설비</h2>
+        <p>하늘·무지개 히어로, 배관공 캐릭터, 시공 사례 글 목록과 많이 본 글. 다크·라이트 모드를 바꿀 수 있어요.</p>
+        <span class="open">시안 열기 →</span>
+      </div>
+    </a>
+    <a class="card" href="twan/index.html">
+      <img src="thumb-twan.jpg" alt="픽셀아트 작업실과 인사말 말풍선이 있는 시안 화면">
+      <div class="body">
+        <span class="ref">레퍼런스: twandeniet.com</span>
+        <h2>박정수 픽셀 작업실</h2>
+        <p>픽셀아트 작업실을 스크롤하면 시공 사례 보드 8건이 나와요. 방 안의 파란 화면을 누르면 소개·경력·연락처가 열려요.</p>
+        <span class="open">시안 열기 →</span>
+      </div>
+    </a>
+  </div>
+
+  <p class="note">전화번호·주소·사업자번호는 모두 예시 값입니다.</p>
+</main>
+</body>
+</html>
